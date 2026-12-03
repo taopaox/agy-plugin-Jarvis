@@ -1,0 +1,18 @@
+{
+  "name": "agy-plugin-jarvis",
+  "displayName": "Jarvis",
+  "version": "0.1.0",
+  "description": "Antigravity account directory manager with a full-page left-sidebar MCP App for organizing accounts, notes, active status, and JSON backups.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open Jarvis account directory",
+    "Summarize my tracked accounts in Jarvis",
+    "Check which account is marked active in Jarvis"
+  ],
+  "author": {
+    "name": "taopaox",
+    "url": "https://github.com/taopaox"
+  },
+  "homepage": "https://github.com/taopaox/agy-plugin-Jarvis",
+  "repository": "https://github.com/taopaox/agy-plugin-Jarvis"
+}
